@@ -1,0 +1,10 @@
+.idea/
+*.iml
+.vscode/
+/out/
+*.class
+.env
+.env.*
+*.log
+/logs/
+/local/
