@@ -14,6 +14,14 @@ java .\src\ChangeReviewLab.java
 
 In IntelliJ IDEA, open `src/ChangeReviewLab.java` and click the green arrow beside `main`.
 
+## Release
+
+Download [Change Review Lab 1.0.0](https://github.com/polarvapourer/Change-Review-Lab/releases/tag/v1.0.0). With Java 25 or later, run the downloaded JAR:
+
+```powershell
+java -jar .\ChangeReviewLab-1.0.0.jar
+```
+
 ## Results
 
 | How the program identifies the edit's source | Correct | Wrong | Unknown |
