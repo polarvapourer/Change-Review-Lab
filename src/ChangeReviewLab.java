@@ -63,7 +63,7 @@ public class ChangeReviewLab {
                 new Scenario("AI edits in editor, no record", true,
                         Origin.AI, Origin.UNKNOWN, ChangeReviewLab::stricterRule),
                 new Scenario("Same AI edit, with a record", true,
-                        Origin.AI, Origin.UNKNOWN, ChangeReviewLab::stricterRule)
+                        Origin.AI, Origin.AI, ChangeReviewLab::stricterRule)
         );
 
         reportAttribution("Location only", scenarios, ChangeReviewLab::guessFromLocation);
